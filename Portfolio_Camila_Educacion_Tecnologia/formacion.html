@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formación académica y propuestas didácticas de Camila Flores.">
+  <title>Formación y propuestas | Camila Flores</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="index.html">Camila Flores<span>.</span></a>
+    <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navegacion" id="navegacion">
+      <a href="index.html">Inicio</a>
+      <a class="activo" href="formacion.html">Formación y propuestas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="tema-boton" id="tema-boton" aria-label="Cambiar tema">☼</button>
+  </header>
+
+  <main class="seccion">
+    <p class="sobretitulo">MI RECORRIDO</p>
+    <h1>Formación y propuestas didácticas</h1>
+    <p class="texto-ancho">En esta sección comparto algunos trabajos y experiencias que forman parte de mi formación docente. Son propuestas que relacionan los contenidos, la planificación y el uso de recursos para enseñar y aprender.</p>
+
+    <section class="bloque-formacion">
+      <h2>Mi formación académica</h2>
+      <div class="tarjetas dos">
+        <article class="tarjeta">
+          <span class="icono">💻</span>
+          <h3>Profesorado de Educación Secundaria en Informática</h3>
+          <p>Formación orientada a la enseñanza de la Informática, el pensamiento lógico, la programación y el uso educativo de las tecnologías.</p>
+        </article>
+        <article class="tarjeta">
+          <span class="icono">📚</span>
+          <h3>Profesorado de Educación Especial</h3>
+          <p>Formación vinculada con la inclusión educativa, las barreras para el aprendizaje, los apoyos y el reconocimiento de las particularidades de cada estudiante.</p>
+        </article>
+      </div>
+      <p class="nota">Editá esta sección si querés precisar años, materias o instituciones. Incluí solamente los datos que quieras hacer públicos.</p>
+    </section>
+
+    <section class="bloque-formacion">
+      <h2>Propuestas y proyectos</h2>
+      <p>Podés seleccionar una categoría para explorar los trabajos.</p>
+      <div class="filtros" role="group" aria-label="Filtrar propuestas">
+        <button class="filtro seleccionado" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="proyecto">Proyectos educativos</button>
+        <button class="filtro" data-filtro="informatica">Informática y TIC</button>
+      </div>
+      <p id="estado-filtro" class="estado" aria-live="polite"></p>
+      <div class="tarjetas dos" id="contenedor-propuestas">
+        <article class="tarjeta propuesta" data-categoria="proyecto">
+          <span class="icono">🌱</span>
+          <h3>Promotores Ambientales: Río Xibi Xibi</h3>
+          <p>Propuesta didáctica para primer grado centrada en el reconocimiento de los seres vivos y su relación con el ambiente, promoviendo el cuidado del río y sus alrededores.</p>
+          <span class="chip">Proyecto educativo</span>
+        </article>
+        <article class="tarjeta propuesta" data-categoria="informatica">
+          <span class="icono">🌐</span>
+          <h3>Curso: Desarrollo de páginas web</h3>
+          <p>Propuesta de enseñanza organizada en módulos de HTML, CSS y JavaScript, con materiales, videotutoriales propios, actividades interactivas y prácticas de programación.</p>
+          <span class="chip">Informática y TIC</span>
+        </article>
+        <article class="tarjeta propuesta" data-categoria="informatica">
+          <span class="icono">🧩</span>
+          <h3>Recursos digitales para enseñar</h3>
+          <p>Exploración y diseño de actividades utilizando herramientas digitales para favorecer la participación, la creatividad y el aprendizaje activo.</p>
+          <span class="chip">Informática y TIC</span>
+        </article>
+        <article class="tarjeta propuesta" data-categoria="proyecto">
+          <span class="icono">📝</span>
+          <h3>Planificación de propuestas didácticas</h3>
+          <p>Diseño de actividades y secuencias que organizan propósitos, contenidos, intervenciones docentes y experiencias de aprendizaje.</p>
+          <span class="chip">Proyecto educativo</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="bloque-formacion">
+      <h2>Herramientas y conocimientos</h2>
+      <div class="etiquetas">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google Classroom</span><span>Recursos digitales</span><span>Planificación didáctica</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Camila Flores · Portfolio educativo y tecnológico</p>
+  </footer>
+</body>
+</html>
